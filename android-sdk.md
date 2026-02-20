@@ -1,5 +1,4 @@
-## Steps to do setup for android SDK in arch. I did from the AUR packages before but had some issues and came did the following one.
-
+## Steps to set up the Android SDK on Arch. I previously installed it from the AUR packages but had some issues, so I followed a different method.
 ```bash
 # 1. Make folders
 mkdir -p ~/Android/Sdk/cmdline-tools
@@ -24,4 +23,7 @@ source ~/.bashrc
 
 # 7. Test
 sdkmanager --list
+
+which adb
+which sdkmanager
 ```
